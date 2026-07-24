@@ -13,7 +13,7 @@ FetchContent_Declare(
 FetchContent_MakeAvailable(SDL2)
 
 # Source files
-add_executable(my_sdl_app src/main.c)
+add_executable(my_sdl_app source/main.c)
 
 # Include directories and linking
 target_include_directories(my_sdl_app PRIVATE ${SDL2_SOURCE_DIR}/include)
